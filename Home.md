@@ -294,5 +294,6 @@ public static final Setting<EntityType<?>> REGISTRY_EXAMPLE =
              })));
 ```
 <br>
+
 This setting uses the `serializer` and `deserializer` methods to convert an EntityType to a string that can be seen on the GUI.<br>
 These can be used in other input types too.
